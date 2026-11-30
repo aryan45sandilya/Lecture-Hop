@@ -92,10 +92,10 @@ Get a free Groq API key at [console.groq.com](https://console.groq.com) — no c
 ```
 lecture-hop/
 ├── src/
-│   ├── App.tsx          # Main React UI
-│   ├── main.tsx         # React entry point
-│   └── index.css        # Global styles
-├── server.ts            # Express API + AI pipeline
+│   ├── archive/initial-ui/App.tsx          # Main React UI
+│   ├── archive/initial-ui/main.tsx         # React entry point
+│   └── archive/initial-ui/index.css        # Global styles
+├── server/server.ts            # Express API + AI pipeline
 ├── vite.config.ts       # Vite configuration
 ├── tsconfig.json        # TypeScript config (frontend)
 ├── tsconfig.server.json # TypeScript config (backend)
@@ -150,3 +150,7 @@ Pull requests are welcome. For major changes, please open an issue first.
 <div align="center">
   <sub>Built with ❤️ using React, Express & Groq AI</sub>
 </div>
+
+## File organization
+
+The active browser application is in `src/`, and the API entry point is `server/server.ts`. The unused root-level UI copy is retained in `archive/initial-ui/`. Package commands and Render configuration use the server entry point in its new location.

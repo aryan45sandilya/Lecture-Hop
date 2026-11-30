@@ -6,9 +6,9 @@
   "scripts": {
     "dev": "npm run dev:api",
     "dev:api": "node --env-file=.env dist-server/server.js",
-    "dev:api:build": "esbuild server.ts --bundle --platform=node --format=esm --packages=external --sourcemap --outdir=dist-server",
+    "dev:api:build": "esbuild server/server.ts --bundle --platform=node --format=esm --packages=external --sourcemap --outdir=dist-server",
     "dev:ui": "vite",
-    "build": "vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs",
+    "build": "vite build && esbuild server/server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs",
     "start": "node dist/server.cjs",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"
