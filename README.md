@@ -50,8 +50,8 @@ YouTube URL  →  AI Analysis  →  Semantic Clustering  →  Prereq Graph  → 
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/yourusername/lecture-hop.git
-cd lecture-hop
+git clone https://github.com/aryan45sandilya/Lecture-Hop.git
+cd Lecture-Hop
 
 # 2. Install dependencies
 npm install
