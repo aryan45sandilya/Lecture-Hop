@@ -31,8 +31,8 @@ YouTube URL  →  AI Analysis  →  Semantic Clustering  →  Prereq Graph  → 
 | Step | What happens |
 |------|-------------|
 | 🔍 **Transcript Extraction** | Pulls and segments lecture content into chunks |
-| 🧠 **Vector Embeddings** | Generates 384-dim semantic vectors per segment |
-| 🗂 **HDBSCAN Clustering** | Groups segments into dense, cohesive topic clusters |
+| 🧠 **Embedding prototype** | Generates placeholder 384-dimensional values for the demo |
+| 🗂 **Clustering prototype** | Simulates clustering progress in the demo pipeline |
 | 🔗 **Prerequisite Mapping** | LLM validates pairwise topic dependencies |
 | 📊 **Topological Sort** | Orders topics via Kahn's algorithm |
 | ⚠️ **Gap Detection** | Flags missing foundational concepts that block learning |
@@ -154,3 +154,7 @@ Pull requests are welcome. For major changes, please open an issue first.
 ## File organization
 
 The active browser application is in `src/`, and the API entry point is `server/server.ts`. The unused root-level UI copy is retained in `archive/initial-ui/`. Package commands and Render configuration use the server entry point in its new location.
+
+## Walkthrough and local checks
+
+The curriculum is a prototype with simulated embedding and clustering stages. See the [code walkthrough](docs/curriculum-prototype.md) and [local verification guide](docs/curriculum-prototype-checks.md).
