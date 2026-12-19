@@ -156,3 +156,9 @@ The active browser application is in `src/`, and the API entry point is `server/
 ## Walkthrough and local checks
 
 The curriculum is a prototype with simulated embedding and clustering stages. See the [code walkthrough](docs/curriculum-prototype.md) and [local verification guide](docs/curriculum-prototype-checks.md).
+
+## Verify the local API connection
+
+The development API listens on port `3001`. Open `http://localhost:3001/api/health` to verify it started, then use the web URL printed by Vite in the other terminal. During local development, Vite forwards `/api` requests to the server on `3001`.
+
+If analysis requests fail after a clean checkout, check the API terminal first and confirm you built the API before starting it. See the [server entry point](server/server.ts), [Vite proxy](vite.config.ts), and [package scripts](package.json).
