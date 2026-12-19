@@ -18,23 +18,21 @@
 
 ## ✨ What is Lecture Hop?
 
-Lecture Hop takes any YouTube educational playlist and **resequences it into the optimal learning order** using AI-driven curriculum analysis.
-
-Most playlists are uploaded in the order they were recorded — not the order you should *learn* them. Lecture Hop fixes that.
+Lecture Hop is a curriculum sequencing prototype. Enter a playlist URL and optionally a topic hint to generate a proposed curriculum. The server orders the generated topics by their prerequisite graph. Compare the result against the original course before relying on the suggested order.
 
 ### How it works
 
 ```
-YouTube URL  →  AI Analysis  →  Semantic Clustering  →  Prereq Graph  →  Optimal Sequence
+Playlist URL + topic hint → generated curriculum → prerequisite graph → suggested order
 ```
 
 | Step | What happens |
 |------|-------------|
-| 🔍 **Transcript Extraction** | Pulls and segments lecture content into chunks |
+| 🔍 **Segment prototype** | Uses generated segment text from the curriculum response or demo fallback |
 | 🧠 **Embedding prototype** | Generates placeholder 384-dimensional values for the demo |
 | 🗂 **Clustering prototype** | Simulates clustering progress in the demo pipeline |
-| 🔗 **Prerequisite Mapping** | LLM validates pairwise topic dependencies |
-| 📊 **Topological Sort** | Orders topics via Kahn's algorithm |
+| 🔗 **Prerequisite Mapping** | Reads the dependencies included in the generated curriculum |
+| 📊 **Topological Sort** | Orders topics from the generated edges and groups videos by topic order |
 | ⚠️ **Gap Detection** | Flags missing foundational concepts that block learning |
 
 ---
