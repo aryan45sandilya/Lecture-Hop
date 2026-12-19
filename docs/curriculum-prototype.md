@@ -8,3 +8,9 @@ When investigating a curriculum result, follow the server events and then inspec
 
 - [Server processing and curriculum stages](../server/server.ts)
 - [Development scripts](../package.json)
+
+## What a restart means for an analysis
+
+The prototype keeps playlists, videos, segments, topics and gaps in maps inside the running server. An analysis receives an ID that the status and gaps endpoints use to look up its records. These records have the lifetime of the server process. After restarting the server, submit the fixture again and use the new ID.
+
+If the UI has an old analysis open after a rebuild, check with a new request before diagnosing its progress display. The [server module](../server/server.ts) contains both the in-memory stores and the API routes.
